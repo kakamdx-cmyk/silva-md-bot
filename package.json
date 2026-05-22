@@ -67,7 +67,7 @@
     "colors": "^1.4.0",
     "didyoumean": "^1.2.2",
     "dotenv": "^16.6.1",
-    "emoji-api": "^2.0.1",
+    "emoji-api": "^3.0.1",
     "express": "^4.22.1",
     "fb-downloader-scrapper": "^3.0.1",
     "ffmpeg": "^0.0.4",
